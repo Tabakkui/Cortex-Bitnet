@@ -1,0 +1,18 @@
+{
+  "model_args": {
+    "dim": 3072,
+    "n_layers": 40,
+    "n_heads": 12,
+    "n_kv_heads": 4,
+    "ffn_dim": 23040,
+    "norm_eps": 1e-06,
+    "rope_theta": 1000042.0,
+    "has_sub_norm": false,
+    "ffn_swiglu": true
+  },
+  "tokenizer_path": "tokenizer_falcon.json",
+  "pad_id": 2023,
+  "eos_id": 11,
+  "chat_format": "falcon",
+  "comment": "Falcon3-10B-Instruct-1.58bit (tiiuae), konvertiert mit tools/convert_falcon.py"
+}

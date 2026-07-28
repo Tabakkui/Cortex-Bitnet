@@ -1,0 +1,9 @@
+# CUDA torch build zuerst nach https://pytorch.org installieren (cu121+),
+# danach xformers passend zur torch-Version.
+torch>=2.4
+xformers>=0.0.27
+tiktoken>=0.7
+tokenizers>=0.19
+safetensors>=0.4
+huggingface_hub>=0.24
+numpy>=1.26
