@@ -103,6 +103,16 @@ start_*.bat              Doppelklick-Starter (Windows)
 - Windows + NVIDIA only (CUDA sm_86 getestet; andere sm_ sollten gehen,
   Kernel sind generisch).
 
+## Unterstützen
+
+Dieses Projekt ist für private Nutzung kostenlos (PolyForm Noncommercial).
+Wenn es dir gefällt, kannst du die Weiterentwicklung mit einer kleinen
+Spende unterstützen — danke! ☕
+
+- PayPal: https://paypal.me/marvinwitte0
+
+(Kommerzielle Nutzung: siehe `LICENSE` — separate Lizenzvereinbarung.)
+
 ## Lizenz
 
 Code: **PolyForm Noncommercial 1.0.0** (`LICENSE`) — komplett eigene
